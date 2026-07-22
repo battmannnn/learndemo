@@ -1,3 +1,3 @@
 # learndemo
 git &amp; github
-<br>  AUTHOR - GAURAV SHINDE
+<br>  AUTHOR - GAURAV (SHINDE)
